@@ -60,7 +60,7 @@
     "date-fns": "^4.1.0",
     "dedent": "^1.6.0",
     "embla-carousel-autoplay": "8.5.2",
-    "embla-carousel-react": "8.5.2",
+    "embla-carousel-react": "8.6.0",
     "front-matter": "^4.0.2",
     "fumadocs-core": "16.10.5",
     "fumadocs-docgen": "3.0.10",
